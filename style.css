@@ -1,0 +1,181 @@
+/* style.css – all styles, no Tailwind */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  padding: 1.5rem;
+  background-color: #e3e8a1; /* fallback */
+  color: #2d2d2d;
+}
+
+/* ----- theme definitions (no tailwind) ----- */
+.theme-custom {
+  background-color: #e3e8a1;
+  color: #2d2d2d;
+}
+.theme-custom .clock-card {
+  background-color: white;
+  color: #2d2d2d;
+  box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1);
+}
+
+.theme-light {
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+.theme-light .clock-card {
+  background-color: white;
+  color: #1f2937;
+  box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1);
+}
+
+.theme-dark {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+.theme-dark .clock-card {
+  background-color: #1f2937;
+  color: #f3f4f6;
+  box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.5);
+}
+
+/* ----- layout ----- */
+.clock-container {
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+}
+
+.clock-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 2rem;
+}
+
+.clock-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.clock-card {
+  border-radius: 1rem;
+  padding: 1.5rem 0.75rem;
+  width: 100%;
+  max-width: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white; /* fallback */
+}
+
+.digit {
+  font-size: 4.5rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #9ca3af;
+  margin-top: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.separator {
+  font-size: 4rem;
+  font-weight: 300;
+  line-height: 1;
+  padding-bottom: 0.75rem;
+  color: inherit;
+}
+
+.clock-footer {
+  margin-top: 3rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+  opacity: 0.8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  background-color: rgba(0, 0, 0, 0.08);
+  padding: 0.25rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  font-family: monospace;
+}
+
+/* theme switcher */
+.theme-switcher {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.swatch {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  border: 2px solid #6b7280;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.swatch:hover {
+  transform: scale(1.1);
+}
+
+.swatch-custom { background-color: #e3e8a1; }
+.swatch-light  { background-color: #ffffff; }
+.swatch-dark   { background-color: #1f2937; }
+
+/* responsive */
+@media (min-width: 640px) {
+  .clock-card {
+    max-width: 160px;
+    padding: 2rem 1.5rem;
+  }
+  .digit {
+    font-size: 6rem;
+  }
+  .separator {
+    font-size: 5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .clock-card {
+    max-width: 180px;
+    padding: 2.5rem 1.5rem;
+  }
+  .digit {
+    font-size: 7rem;
+  }
+  .clock-title {
+    font-size: 3.5rem;
+  }
+}

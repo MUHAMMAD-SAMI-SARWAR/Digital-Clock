@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Digital Clock · 12h</title>
+  <!-- Google Font for clean look -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- separate CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="body" class="theme-custom">
+  <!-- theme switcher -->
+  <div class="theme-switcher">
+    <button onclick="setTheme('theme-custom')" class="swatch swatch-custom" title="Green theme"></button>
+    <button onclick="setTheme('theme-light')" class="swatch swatch-light" title="Light theme"></button>
+    <button onclick="setTheme('theme-dark')" class="swatch swatch-dark" title="Dark theme"></button>
+  </div>
+
+  <main class="clock-container">
+    <h1 class="clock-title">Animated Digital Clock</h1>
+
+    <div class="clock-display">
+      <!-- hours -->
+      <div class="clock-card">
+        <span id="hours" class="digit">12</span>
+        <span class="label">Hours</span>
+      </div>
+      <span class="separator">:</span>
+      <!-- minutes -->
+      <div class="clock-card">
+        <span id="minutes" class="digit">00</span>
+        <span class="label">Minutes</span>
+      </div>
+      <span class="separator">:</span>
+      <!-- seconds -->
+      <div class="clock-card">
+        <span id="seconds" class="digit">00</span>
+        <span class="label">Seconds</span>
+      </div>
+    </div>
+
+    <footer class="clock-footer">
+      <span>HTML · CSS · JS</span>
+      <span class="badge">12‑hour format</span>
+    </footer>
+  </main>
+
+  <!-- separate JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
